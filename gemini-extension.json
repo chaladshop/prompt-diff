@@ -1,0 +1,15 @@
+{
+  "name": "prompt-diff",
+  "version": "0.1.0",
+  "description": "Deterministic Prompt Regression Tester, Token-Cost Diff Benchmarker & stdio MCP Server",
+  "contextFileName": "skills/prompt-diff/SKILL.md",
+  "mcpServers": {
+    "prompt-diff": {
+      "command": "python3",
+      "args": [
+        "prompt_diff.py",
+        "mcp"
+      ]
+    }
+  }
+}

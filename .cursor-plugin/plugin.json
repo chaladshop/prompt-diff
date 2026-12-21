@@ -1,0 +1,9 @@
+{
+  "name": "prompt-diff",
+  "version": "0.1.0",
+  "description": "Deterministic Prompt Regression Tester, Token-Cost Diff Benchmarker & stdio MCP Server",
+  "license": "MIT",
+  "skills": [
+    "./skills/prompt-diff"
+  ]
+}

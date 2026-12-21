@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "prompt-diff": {
+      "command": "python3",
+      "args": [
+        "prompt_diff.py",
+        "mcp"
+      ],
+      "env": {}
+    }
+  }
+}
