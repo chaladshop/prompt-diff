@@ -1,5 +1,15 @@
 # prompt-diff
 
+
+## 30-Second Live Demo
+
+[![prompt-diff 30s Demo](https://www.chaladshop.store/demos/media/demo-storefront-hero.gif)](https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4)
+
+- **Watch HD MP4 (1280x720):** https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4
+- **Live Endpoint / Catalog:** https://www.chaladshop.store/mcp/prompt-diff
+- **Optional Pro Pack ($39 Bundle, use `LAUNCH20` for 20% off):** https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02
+- **US Sales & Technical Concierge (SMS/Call):** `+1 (915) 335-7114` (Text `DEMO` or `LAUNCH20`)
+
 **Deterministic Prompt Regression Tester, Token-Cost Diff Benchmarker & stdio MCP Server**
 
 Catch prompt regressions and token-bloat bills before shipping. Diff baseline vs candidate prompts, calculate monthly USD impact across GPT-4o/Claude/Gemini/DeepSeek, enforce must-contain/forbid assertions, and fail CI deterministically.
